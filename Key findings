@@ -1,0 +1,11 @@
+📊 Project Summary: NYC Airbnb Budget Market Analysis (2019)
+Objective:
+To clean and analyze New York City's 2019 Airbnb listing data to uncover pricing, availability, and demand trends specifically within the budget traveler market (listings priced between $1 and $99/night with minimum stays under 365 days).
+Methodology:
+•	Data Cleaning: Removed duplicate listings, standardized geographic coordinates, imputed missing review counts and host names, and filtered out luxury/long-term outliers (price >= $100 and minimum_nights >= 365).
+•	Exploratory Analysis & Visualization: Answered 20 core business questions across location demand, property types, host concentration, and seasonal review velocity using Python (Pandas, NumPy, Matplotlib, and Seaborn).
+Key Findings:
+•	Market Composition: Private rooms dominate the sub-$100 NYC rental market, as entire apartments rarely fall within this budget tier.
+•	Geographic Hotspots: Brooklyn leads in overall budget listing volume, while Manhattan maintains the highest average nightly rates even within the $100 price cap.
+•	Availability vs. Demand: High year-round calendar availability (270–365 days) does not translate to higher review counts; competitively priced listings with lower minimum-night requirements drive the highest guest turnover.
+•	Host Activity: A subset of multi-listing hosts operates multiple budget rentals simultaneously, indicating commercial activity even in the affordable segment.
